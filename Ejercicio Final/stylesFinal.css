@@ -1,0 +1,46 @@
+:root {
+    --blue: #1e90ff;
+    --white: #ffffff;
+    --pink: #e12afb;
+    --green: #00ff00;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.shopping-cart {
+    margin-left: 10px;
+    animation: slideIn 1s ease-in-out;
+}
+
+@keyframes slideIn {
+    0% {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.btn-pay {
+    background-color: var(--blue);
+    color: var(--white);
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.btn-pay:hover {
+    background-color: #004488;
+    cursor: pointer;
+}
+
+.btn-pay:active {
+    background-color: var(--green);
+    color: black;
+
+}
